@@ -1,0 +1,104 @@
+body {
+  background: linear-gradient(to bottom, #0a001a, #25003e);
+  color: #fff;
+  font-family: 'Comic Sans MS', cursive;
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('https://cdn.pixabay.com/photo/2017/10/25/13/32/halloween-2883911_1280.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.container {
+  text-align: center;
+  position: relative;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #ff6600;
+}
+
+h1 {
+  color: #ff8800;
+  text-shadow: 0 0 10px #ff6600;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.score {
+  font-size: 1.3em;
+  margin: 10px 0;
+}
+
+.buttons {
+  margin-bottom: 10px;
+}
+
+button {
+  background: #ff6600;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.1em;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 5px;
+  transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+  background: #ffa31a;
+  transform: scale(1.1);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#game-area {
+  position: relative;
+  width: 90vw;
+  height: 60vh;
+  border: 2px solid #ff6600;
+  border-radius: 10px;
+  margin-top: 10px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 20px #ff6600 inset;
+  backdrop-filter: blur(4px);
+}
+
+.pumpkin {
+  position: absolute;
+  width: 70px;
+  cursor: pointer;
+  animation: float 2s ease-in-out infinite;
+  transition: transform 0.2s;
+}
+
+.pumpkin:hover {
+  transform: scale(1.2);
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.popup {
+  font-size: 2em;
+  color: #ff6600;
+  text-shadow: 0 0 8px #ffa31a;
+  animation: fade 1s ease-out forwards;
+}
+
+@keyframes fade {
+  0% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(2); }
+}

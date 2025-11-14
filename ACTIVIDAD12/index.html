@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interfaz Adaptable y Accesible</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <h1 class="logo">ACTIVIDAD12</h1>
+    <nav class="nav" role="navigation" aria-label="Menú principal">
+      <button id="menu-btn" class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="menu">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Servicios</a></li>
+        <li><a href="#">Acerca de</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content" role="main">
+  <section class="card">
+  <img src="img/imagen1.jpg" alt="Persona trabajando en computadora, ejemplo de diseño adaptable">
+  <h2>Título de Sección 1</h2>
+  <p>Este es un ejemplo de texto dentro de una tarjeta responsiva. Se adapta a diferentes pantallas usando unidades relativas y flexbox.</p>
+</section>
+
+<section class="card">
+  <img src="img/imagen2.jpg" alt="Diseño accesible con iconos de accesibilidad">
+  <h2>Título de Sección 2</h2>
+  <p>El diseño accesible incluye buen contraste, navegación por teclado y etiquetas ARIA para mejorar la inclusión digital.</p>
+</section>
+
+<section class="card">
+  <img src="img/imagen3.jpg" alt="Personas usando distintos dispositivos mostrando diseño flexible">
+  <h2>Título de Sección 3</h2>
+  <p>Gracias al uso de media queries y medidas relativas, el contenido se adapta perfectamente a cualquier dispositivo.</p>
+</section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <p>&copy; 2025 Mi Sitio Web | Diseñado con accesibilidad y adaptabilidad en mente.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

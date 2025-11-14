@@ -1,0 +1,17 @@
+[
+             {
+                "nombre" : "luis",
+                "correo" : "luis@empty.com",
+                "color" : "#ff0000"
+             },
+             {
+                "nombre" : "samuel",
+                "correo" : "samuel@empty.com",
+                "color" : "#00ff0dff"
+             },
+             {
+                "nombre" : "Martin",
+                "correo" :"Martin@empty.com",
+                "color" : "#250707ff"
+             }
+]

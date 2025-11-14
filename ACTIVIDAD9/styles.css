@@ -1,0 +1,157 @@
+/* ======== ESTILOS GENERALES ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+/* ======== ENCABEZADO Y MENÚ PRINCIPAL ======== */
+header {
+    background: #333;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 0.5em;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 1em;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+    color: #ffcc00;
+    text-decoration: underline;
+}
+
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.container {
+    display: flex;
+    flex: 1;
+}
+
+/* ======== BARRA LATERAL ======== */
+aside {
+    width: 20%;
+    background: #e9e9e9;
+    padding: 1em;
+}
+
+aside h2 {
+    font-size: 1.2em;
+    margin-bottom: 0.5em;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside ul li {
+    margin-bottom: 0.5em;
+}
+
+aside ul li a {
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+aside ul li a:hover {
+    color: #0078d4;
+    text-decoration: underline;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+main {
+    flex: 1;
+    padding: 1.5em;
+    scroll-behavior: smooth;
+}
+
+section {
+    margin-bottom: 2em;
+}
+
+section h2 {
+    color: #333;
+    margin-bottom: 0.5em;
+}
+
+article h3 {
+    color: #0078d4;
+}
+
+article {
+    margin-bottom: 1em;
+}
+
+/* ======== PIE DE PÁGINA ======== */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+
+footer nav ul {
+    list-style: none;
+    margin-top: 0.5em;
+}
+
+footer nav ul li {
+    display: inline-block;
+    margin: 0 0.5em;
+}
+
+footer nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+footer nav ul li a:hover {
+    color: #ffcc00;
+}
+
+/* ======== ACCESIBILIDAD ======== */
+a:focus {
+    outline: 3px solid #ffcc00;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 0.5em 0;
+    }
+}

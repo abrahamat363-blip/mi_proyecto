@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Registro</title>
+</head>
+<body>
+  <h1>Registro de Usuario</h1>
+  <form action="/enviar" method="post">
+
+   
+    <fieldset>
+      <legend>Información personal</legend>
+
+      <label for="nombre">Nombre completo (obligatorio):</label><br>
+      <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="50"><br><br>
+
+      <label for="correo">Correo electrónico:</label><br>
+      <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required><br><br>
+
+      <label for="fecha_nac">Fecha de nacimiento:</label><br>
+      <input type="date" id="fecha_nac" name="fecha_nac" required><br><br>
+
+      <label for="edad">Edad:</label><br>
+      <input type="number" id="edad" name="edad" min="18" max="120" required><br><br>
+
+      <label for="ciudad">Ciudad de residencia:</label><br>
+      <select id="ciudad" name="ciudad" required>
+        <option value="">Seleccione su ciudad</option>
+        <option value="cdmx">Ciudad de México</option>
+        <option value="mty">Monterrey</option>
+        <option value="gdl">Guadalajara</option>
+        <option value="otra">Otra</option>
+      </select><br><br>
+    </fieldset>
+
+   
+    <fieldset>
+      <legend>Género</legend>
+      <input type="radio" id="masculino" name="genero" value="M" required>
+      <label for="masculino">Masculino</label><br>
+
+      <input type="radio" id="femenino" name="genero" value="F">
+      <label for="femenino">Femenino</label><br>
+
+      <input type="radio" id="otro" name="genero" value="O">
+      <label for="otro">Otro</label>
+    </fieldset><br>
+
+  
+    <fieldset>
+      <legend>Seguridad</legend>
+      <label for="password">Contraseña:</label><br>
+      <input type="password" id="password" name="password" required minlength="6"><br><br>
+    </fieldset>
+
+    
+    <label for="comentarios">Comentarios o descripción:</label><br>
+    <textarea id="comentarios" name="comentarios" rows="4" cols="40" placeholder="Escribe aquí..."></textarea><br><br>
+
+    
+    <input type="checkbox" id="terminos" name="terminos" required>
+    <label for="terminos">Acepto los términos y condiciones</label><br><br>
+
+  
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>

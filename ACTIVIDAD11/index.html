@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manipulación del DOM, Animaciones y Validación</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="fade-slide">
+    <h1>Interfaz Dinámica con JavaScript</h1>
+  </header>
+
+  <main>
+    <!-- Sección del formulario -->
+    <section id="form-section" class="fade-slide">
+      <h2>Formulario de contacto</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Nombre" required>
+        <input type="email" id="email" placeholder="Correo electrónico" required>
+        <textarea id="message" placeholder="Mensaje" required></textarea>
+        <button type="submit" class="bounce-btn">Enviar</button>
+      </form>
+      <div id="formResult"></div>
+    </section>
+
+    <!-- Sección de lista dinámica -->
+    <section id="list-section" class="fade-slide">
+      <h2>Lista dinámica</h2>
+      <div id="addItemContainer">
+        <input type="text" id="newItemInput" placeholder="Escribe un nuevo elemento">
+        <button id="addItemBtn" class="bounce-btn">Agregar elemento</button>
+      </div>
+      <ul id="itemList"></ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

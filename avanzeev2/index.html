@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loca - Prototipo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- LOGIN -->
+    <section class="login active" id="login">
+      <h2>Bienvenido</h2>
+      <p class="subtitle">Inicia sesión para continuar</p>
+
+      <div class="input-group">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" placeholder="example@mail.com">
+      </div>
+
+      <div class="input-group">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" placeholder="•••••••">
+      </div>
+
+      <button class="btn" onclick="openMap()">Iniciar sesión</button>
+      <a href="#">¿Olvidaste tu contraseña?</a>
+      <a href="#">Crear cuenta nueva</a>
+    </section>
+
+    <!-- MAPA -->
+    <section class="map-screen" id="map-screen">
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar ubicación...">
+      </div>
+      <div class="map-container">
+        <img src="mapa-simulacion.png" alt="Mapa simulado">
+      </div>
+      <button class="btn btn-back" onclick="goBack()">Cerrar sesión</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
